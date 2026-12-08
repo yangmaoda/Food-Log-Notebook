@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif-display: "Fraunces", "Noto Serif SC", Georgia, serif;
+  --font-sans-body: "Plus Jakarta Sans", "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono-num: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #FAF7F2;
+    color: #26201B;
+    font-family: var(--font-sans-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Subtle warm paper scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #DDD4C6;
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #C7BBA8;
+  }
+}
+
+.font-journal-serif {
+  font-family: var(--font-serif-display);
+}
+
+.font-tabular-mono {
+  font-family: var(--font-mono-num);
+  font-variant-numeric: tabular-nums;
+}
